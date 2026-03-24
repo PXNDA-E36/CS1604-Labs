@@ -1,0 +1,13 @@
+- ArrayList not imported
+- Random not imported
+- Missing semi-colon at end of line 40
+- Reader not imported
+- FileReader not imported
+- BufferReader not imported
+- StreamTokenizer not imported
+- sum misspelt as sun on line 84
+- Missing semi-colon at end of line 106
+- i type not declared on line 125
+- Missing semi-colon between iter and ++i on line 140
+- { instead of } on line 152uu
+- %% should be % on line 175
